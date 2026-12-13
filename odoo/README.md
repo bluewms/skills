@@ -16,7 +16,7 @@
   for src in odoo-*; do
     test -f "$src/SKILL.md"
     if [ -e "$dest/$src" ] || [ -L "$dest/$src" ]; then
-      echo "已存在 $dest/$src，请先备份" >&2
+      echo "已存在 ${dest}/${src}，请先备份" >&2
       exit 1
     fi
   done
